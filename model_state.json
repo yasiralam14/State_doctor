@@ -1,0 +1,19 @@
+{
+    "patient_profile": "Demographic information gathered so far (e.g., '45-year-old male'). Leave empty if unknown.",
+    "chief_complaint": "The initial primary symptom or reason for the visit.",
+    "confirmed_symptoms": [
+        "List of present symptoms with specific details like severity, onset, or location (e.g., 'Sharp chest pain radiating to the left arm')."
+    ],
+    "ruled_out_symptoms": [
+        "List of symptoms the patient explicitly denied to prevent re-asking (e.g., 'No shortness of breath', 'No nausea')."
+    ],
+    "medical_history_and_risk_factors": [
+        "Confirmed or denied past medical history, family history, lifestyle, and demographic risk factors (antecedents)."
+    ],
+    "differential_diagnoses": [
+        "Top 5-7 suspected conditions currently being evaluated based on accumulated evidence."
+    ],
+    "clinical_reasoning": "Internal logic synthesizing the current findings, explaining why the top diagnoses are suspected, and identifying the critical missing evidence needed to confirm or rule them out.",
+    "next_step_objective": "The specific clinical goal for the upcoming turn (e.g., 'Ask if the pain worsens with exertion to evaluate for angina').",
+    "action_type": "'question' or 'diagnosis'"
+}

@@ -1,0 +1,357 @@
+{
+    "num_patients_evaluated": 25,
+    "base_model_win_percentage": 4.0,
+    "sft_model_win_percentage": 8.0,
+    "results": [
+        {
+            "patient_id": 0,
+            "correct_diagnosis": "GERD",
+            "base_model": {
+                "last_response": "Considering your smoking history, previous lung problems, and the changes in your sputum, I'm going to take a closer look. Based on the information provided, I'm confident that you are experiencing a flare-up of your COPD. \n\nDIAGNOSIS: Chronic Obstructive Pulmonary Disease (COPD) Flare-up",
+                "predicted_diagnosis": "Chronic Obstructive Pulmonary Disease (COPD) Flare-up",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Cough\", \"confirmed_symptoms\": [\"Cough\"], \"ruled_out_symptoms\": [\"Pain\", \"Rash\", \"Tonsillar pain\", \"Pharyngeal pain\", \"Sore throat\", \"Nasal congestion\", \"Clear runny nose\", \"Cheek pain\", \"Tonsillar pain\", \"Pharyngeal pain\", \"Cheek pain\", \"Pharynx pain\", \"Tonsils pain\", \"Pharynx pain\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Bronchitis\", \"Influenza\", \"Pneumonia\", \"Acute rhinosinusitis\", \"Chronic rhinosinusitis\", \"Bronchospasm / acute asthma exacerbation\", \"Acute COPD exacerbation / infection\"], \"clinical_reasoning\": \"The patient has a cough and has ruled out several symptoms. The next step is to determine if the patient is experiencing pain in the pharynx to further refine the differential diagnoses.\", \"next_step_objective\": \"Determine if the patient is experiencing pain in the pharynx\", \"action_type\": \"question\"}Do you feel any pain in your pharynx?",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 1,
+            "correct_diagnosis": "Bronchitis",
+            "base_model": {
+                "last_response": "Based on your symptoms of constant lower back pain, especially with physical activity, and the fact that you haven't had any imaging tests, I'm going to take a educated guess.\n\nDIAGNOSIS: Herniated Disc or Degenerative Disc Disease",
+                "predicted_diagnosis": "Herniated Disc or Degenerative Disc Disease",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Pain in left breast area\", \"confirmed_symptoms\": [\"Sharp pain in left breast area\", \"Sudden onset of pain\", \"Pain\"], \"ruled_out_symptoms\": [\"Asthma\", \"Bronchodilator use\", \"COPD\", \"History of heart attack\", \"Angina\", \"History of pneumonia\", \"COPD\", \"Pain exacerbated by coughing, lifting, or straining\", \"High blood pressure\", \"Medications for high blood pressure\", \"History of stroke or transient ischemic attack (TIA)\", \"Pain in the back of the chest on the right side\", \"Rheumatoid Arthritis\", \"Pain in the posterior chest wall\", \"Pain in the left scapula\", \"Pain in the posterior chest wall on the right side\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Spontaneous pneumothorax\", \"Spontaneous rib fracture\", \"Acute laryngitis\", \"Bronchitis\", \"Pneumonia\", \"Unstable angina\", \"Stable angina\"], \"clinical_reasoning\": \"The patient has a sharp pain in the left breast area with a sudden onset. The pain does not radiate to another location, and the patient has not experienced shortness of breath or difficulty breathing. The next step is to determine if the patient is experiencing",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 2,
+            "correct_diagnosis": "Acute dystonic reactions",
+            "base_model": {
+                "last_response": "That's a key piece of information. Based on your symptoms of a brief, sudden feeling of suffocation and loss of consciousness, I'm going to take a confident stance on your diagnosis.\n\nDIAGNOSIS: Hypnic Episode",
+                "predicted_diagnosis": "Hypnic Episode",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Short episodes of suffocation with inability to breathe or speak\", \"confirmed_symptoms\": [\"Short episodes of suffocation\", \"Inability to breathe or speak\", \"Suffocation\"], \"ruled_out_symptoms\": [\"Sense of impending doom or fear of death\", \"Pain in throat or thyroid cartilage area\", \"Pain in breast area\", \"History of gastroesophageal reflux\", \"History of obstructive sleep apnea\", \"History of pericarditis\", \"Pain in thyroid cartilage area\", \"Pain in breast area\", \"Pain in pharynx area\", \"History of chronic kidney failure\", \"History of heart attack\", \"Angina (chest pain)\", \"History of stroke\", \"History of head trauma\", \"Travel out of the country in the last 4 weeks\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Larygospasm\", \"Epiglottitis\", \"Acute laryngitis\", \"Bronchospasm / acute asthma exacerbation\", \"Acute pulmonary edema\", \"Pulmonary embolism\", \"Unstable angina\"], \"clinical_reasoning\": \"The patient has confirmed episodes of suffocation and inability to breathe or speak, which are consistent with laryngospasm. No other symptoms or risk factors suggest a different diagnosis.\", \"next_step_objective\": \"Final diagnosis",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 3,
+            "correct_diagnosis": "Acute laryngitis",
+            "base_model": {
+                "last_response": "Considering the location and characteristics of the pain, I'm going to take a closer look. Based on the fact that the pain is constant, located in the pelvic area, more on one side, and not related to the reproductive system or urination, I'm going to take a guess. \n\nDIAGNOSIS: Ovarian Cyst",
+                "predicted_diagnosis": "Ovarian Cyst",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Chest pain\", \"confirmed_symptoms\": [\"Sharp chest pain\"], \"ruled_out_symptoms\": [\"Hypertension\", \"Medication for hypertension\", \"Asthma\", \"Bronchodilator use\", \"History of heart attack\", \"Angina\", \"COPD\", \"Pneumonia\", \"Pain in breast area\", \"Pain on left side of chest\", \"Pain on right side of chest\", \"Pain in posterior chest wall\", \"Pain in pharynx\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Spontaneous pneumothorax\", \"Spontaneous rib fracture\", \"Pneumonia\", \"Bronchitis\", \"Acute laryngitis\", \"Unstable angina\", \"Acute COPD exacerbation / infection\"], \"clinical_reasoning\": \"The patient has ruled out pain in the pharynx, which helps to refine the differential diagnoses. The next step is to determine if the patient is experiencing pain in the breast area to further narrow down the potential causes of chest pain.\", \"next_step_objective\": \"Determine if the patient is experiencing pain in the breast area\", \"action_type\": \"question\"}Do you feel any pain in your breast area?",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 4,
+            "correct_diagnosis": "URTI",
+            "base_model": {
+                "last_response": "Considering your symptoms, I'm going to ask: Have you experienced a tickly sensation in the back of your throat that worsens when you are exposed to certain times of day, such as morning or night, and you have a runny nose, sore throat, and cough?",
+                "predicted_diagnosis": "None",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Cough\", \"confirmed_symptoms\": [\"Cough\"], \"ruled_out_symptoms\": [\"Pain\", \"COPD\", \"Asthma\", \"Bronchodilator use\", \"Heart failure\", \"Recent international travel\", \"History of COPD\", \"History of asthma\", \"Use of bronchodilator\", \"Smoking history\", \"History of pneumonia\", \"History of heart attack\", \"Angina\", \"Stroke\", \"Gastroesophageal reflux\", \"Heart attack\", \"Angina\", \"History of stroke\", \"Forehead pain\", \"Breast pain\", \"Ankle pain\", \"Breast pain\", \"Forehead pain\", \"Ankle pain\", \"Breast pain\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Bronchitis\", \"Influenza\", \"Pneumonia\", \"Acute rhinosinusitis\", \"Chronic rhinosinusitis\", \"Bronchospasm / acute asthma exacerbation\", \"Acute COPD exacerbation / infection\"], \"clinical_reasoning\": \"The patient has a cough and has ruled out several conditions. The next step is to determine if the patient is experiencing pain in the breast, which can help refine the differential diagnoses.\", \"next_step_objective\": \"Determine if the patient is experiencing pain in the breast\", \"action_type\": \"question\"}Do you",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 5,
+            "correct_diagnosis": "URTI",
+            "base_model": {
+                "last_response": "The fact that you're not physically active or inactive for a prolonged period suggests that the pain might not be related to overuse or disuse. Considering all the information, I'm going to take a step back and look at the overall picture. \n\nDIAGNOSIS: Fibromyalgia",
+                "predicted_diagnosis": "Fibromyalgia",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Diffuse muscle pain and fever\", \"confirmed_symptoms\": [\"Diffuse muscle pain\", \"Fever\"], \"ruled_out_symptoms\": [\"Head trauma\", \"Rheumatoid Arthritis\", \"History of heart attack\", \"Angina\", \"Asthma\", \"Bronchodilator use\", \"History of pericarditis\", \"Pain in left breast\", \"Pain in right breast\", \"Rash\", \"Cough\", \"Travel out of the country in the last 4 weeks\", \"Chronic kidney failure\", \"Obstructive sleep apnea (OSA)\", \"GERD\", \"Pain in left iliac fossa\", \"Pain in right iliac fossa\", \"Pain in right breast\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Influenza\", \"SLE\", \"Sarcoidosis\", \"Acute pulmonary edema\", \"Myocarditis\", \"Acute dystonic reactions\", \"Myasthenia gravis\"], \"clinical_reasoning\": \"The patient has confirmed diffuse muscle pain and fever but has ruled out several symptoms and pain in specific areas. The next step is to determine if the patient is experiencing pain in the right iliac fossa to further refine the differential diagnoses.\", \"next_step_objective\": \"Determine if the patient is experiencing pain in the right iliac fossa",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 6,
+            "correct_diagnosis": "Inguinal hernia",
+            "base_model": {
+                "last_response": "Based on the information you've provided, I'm going to take a step back and consider the symptoms you've described: constant back pain that worsens with movement, no recent trauma or injury, no changes in bowel or bladder habits, no systemic symptoms, and no previous episodes of back pain. \n\nConsidering these factors, I'm going to take a educated guess that the pain could be related to a condition such as degenerative disc disease or spinal stenosis, but without further testing or a physical examination, it's difficult to pinpoint the exact cause.\n\nHowever, I'm going to take a more specific guess that the pain could be related to a condition such as \n\nDIAGNOSIS: Degenerative Disc Disease",
+                "predicted_diagnosis": "Degenerative Disc Disease",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Pain in left breast area\", \"confirmed_symptoms\": [\"Dull ache in left breast area\", \"Pain in left breast area\", \"Sudden onset of pain\", \"Pain duration of 2 weeks\", \"Pain\"], \"ruled_out_symptoms\": [\"Pain changes with deep breaths\", \"Pain changes with coughing\", \"Pain in posterior chest wall on the right side\", \"Pain in posterior chest wall on the left side\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Spontaneous pneumothorax\", \"Spontaneous rib fracture\", \"Acute laryngitis\", \"Bronchitis\", \"Acute COPD exacerbation / infection\", \"Pneumonia\", \"Unstable angina\"], \"clinical_reasoning\": \"The patient does not feel pain in the posterior chest wall on the right side, which further helps to rule out certain conditions. The next step is to determine if the patient is experiencing pain in the posterior chest wall on the left side to further refine the differential diagnoses.\", \"next_step_objective\": \"Determine if the patient is experiencing pain in the posterior chest wall on the left side\", \"action_type\": \"question\"}I see. Can you tell me if you are feeling any pain in the posterior chest wall on the left side?",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 7,
+            "correct_diagnosis": "Spontaneous pneumothorax",
+            "base_model": {
+                "last_response": "DIAGNOSIS: Myocardial Infarction (Heart Attack)",
+                "predicted_diagnosis": "Myocardial Infarction (Heart Attack)",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Chest pain at rest\", \"confirmed_symptoms\": [\"Chest pain at rest\", \"Chest pain\"], \"ruled_out_symptoms\": [\"Radiating chest pain\", \"Localized lower chest pain\", \"Localized upper chest pain\", \"Localized breast area pain\", \"Asthma\", \"Bronchodilator use\", \"COPD\", \"Bronchodilator use for COPD\", \"History of pericarditis\", \"History of heart attack\", \"Angina\", \"History of pericarditis\", \"Asthma diagnosis\", \"Bronchodilator use in the past\", \"COPD\", \"History of pneumonia\", \"Chronic obstructive pulmonary disease (COPD)\", \"Travel out of the country in the last 4 weeks\", \"Pain in the left breast\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Pulmonary embolism\", \"Pneumonia\", \"Costochondritis\", \"Acute myocardial infarction\", \"Unstable angina\", \"Stable angina\", \"Bronchitis\"], \"clinical_reasoning\": \"The patient's chief complaint is chest pain at rest. The next step is to determine if the patient is experiencing pain in the upper chest to further refine the differential diagnoses.\", \"next_step_objective\": \"Determine if the patient is experiencing pain in the upper chest\", \"action",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 8,
+            "correct_diagnosis": "Bronchitis",
+            "base_model": {
+                "last_response": "That helps to narrow it down. Based on your symptoms of constant back pain that worsens with movement, muscle spasms, and stiffness, especially in the morning, I'm going to take a confident step. \n\nDIAGNOSIS: Degenerative Disc Disease",
+                "predicted_diagnosis": "Degenerative Disc Disease",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Pain in left breast area\", \"confirmed_symptoms\": [\"Sharp pain in left breast area\", \"Sudden onset of pain\", \"Pain worsens with coughing, lifting, or straining\", \"Pain on the left side of the chest\", \"Pain\"], \"ruled_out_symptoms\": [\"Asthma\", \"Bronchodilator use\", \"COPD\", \"History of heart attack\", \"Angina\", \"History of pneumonia\", \"COPD\", \"Pain in posterior chest wall\", \"Anemia\", \"Pain in posterior chest wall\", \"Asthma\", \"Bronchodilator use\", \"Smoking history\", \"Travel out of the country in the last 4 weeks\", \"Pain in the posterior chest wall on the right side\", \"Radiating pain\", \"Cough with colored or more abundant sputum\", \"Fever\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Spontaneous pneumothorax\", \"Spontaneous rib fracture\", \"Pneumonia\", \"Bronchitis\", \"Unstable angina\", \"Stable angina\", \"Acute laryngitis\"], \"clinical_reasoning\": \"The patient has confirmed symptoms of sharp pain in the left breast area that worsens with coughing, lifting, or straining, and has a sudden onset. The patient has",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 9,
+            "correct_diagnosis": "GERD",
+            "base_model": {
+                "last_response": "Consuming a large amount of iron-rich foods or supplements can cause the stools to turn black due to the body's attempt to eliminate excess iron. This is a classic sign of iron overdose. \n\nDIAGNOSIS: Acute Iron Overload",
+                "predicted_diagnosis": "Acute Iron Overload",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Concern about black stools\", \"confirmed_symptoms\": [\"Black stools\"], \"ruled_out_symptoms\": [\"Dizziness\", \"Lightheadedness\", \"Pain in the upper chest\", \"Pain in the epigastric region\", \"Pain in the hypochondrium\", \"Pain in the flank\", \"Light red blood or blood clots in stool\", \"Pain anywhere in the body\", \"Travel out of the country in the last 4 weeks\", \"Pain in the left hypochondrium\", \"History of anemia\", \"Pain in the epigastric region\", \"Pain in the left hypochondrium\", \"Flank pain\", \"Pain in the epigastric region\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Gastrointestinal bleeding\", \"Peptic ulcer disease\", \"Esophageal varices\", \"Mallory-Weiss tear\", \"Swallowed blood\", \"Iron supplements\"], \"clinical_reasoning\": \"The patient has black stools and has ruled out several symptoms and a history of anemia. The next step is to determine if the patient is experiencing pain in the left hypochondrium to further refine the differential diagnoses.\", \"next_step_objective\": \"Determine if the patient is experiencing pain in the left hypochondrium\", \"action_type\": \"question\"}Do you feel",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 10,
+            "correct_diagnosis": "Bronchitis",
+            "base_model": {
+                "last_response": "Considering your symptoms, I'm going to take a closer look. \n\nDIAGNOSIS: Herniated Disc or Degenerative Disc Disease",
+                "predicted_diagnosis": "Herniated Disc or Degenerative Disc Disease",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Pain in the posterior chest wall on the right side\", \"confirmed_symptoms\": [\"Posterior chest wall pain on the right side\", \"Gradual onset of pain\", \"Pain\"], \"ruled_out_symptoms\": [\"Asthma\", \"Bronchodilator use\", \"COPD\", \"Bronchodilator use in the past\", \"Migraines\", \"Family history of migraines\", \"History of heart attack\", \"Angina\", \"Swelling in one or more areas of the body\", \"Rheumatoid Arthritis\", \"COPD\", \"History of pneumonia\", \"History of stroke\", \"Excessive alcohol use or alcohol addiction\", \"Gastroesophageal reflux\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Spontaneous pneumothorax\", \"Spontaneous rib fracture\", \"Pneumonia\", \"Bronchitis\", \"Acute laryngitis\", \"Cluster headache\", \"Localized edema\"], \"clinical_reasoning\": \"The patient has confirmed the gradual onset of posterior chest wall pain on the right side and has ruled out several conditions, including gastroesophageal reflux. The next step is to determine if the patient has traveled out of the country recently, which could be relevant for certain diagnoses.\", \"next_step_objective\": \"Determine if the patient has traveled out of the country in the last",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 11,
+            "correct_diagnosis": "Bronchitis",
+            "base_model": {
+                "last_response": "Considering your recent onset of constant pain in the lower back, which worsens with activity, I'm going to take a closer look. \n\nDIAGNOSIS: Herniated Disc or Lower Back Strain",
+                "predicted_diagnosis": "Herniated Disc or Lower Back Strain",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Pain in left breast area\", \"confirmed_symptoms\": [\"Sharp pain in left breast area\", \"Sudden onset of pain\", \"Pain\"], \"ruled_out_symptoms\": [\"Asthma\", \"Bronchodilator use\", \"COPD\", \"History of heart attack\", \"Angina\", \"History of pneumonia\", \"Pain in posterior chest wall on the right side\", \"Pain in posterior chest wall on the left side\", \"High blood pressure\", \"Pain in posterior chest wall on the left side\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Spontaneous pneumothorax\", \"Spontaneous rib fracture\", \"Acute laryngitis\", \"Bronchitis\", \"Pneumonia\", \"Unstable angina\", \"Stable angina\"], \"clinical_reasoning\": \"The patient confirms the chief complaint is pain in the left breast area, which is sharp and sudden in onset. The pain is not in the posterior chest wall, which helps rule out certain conditions. The next step is to determine if the patient is experiencing pain in the posterior chest wall on the right side to further refine the differential diagnoses.\", \"next_step_objective\": \"Determine if the patient is experiencing pain in the posterior chest wall on the right side\", \"action_type\": \"question\"}I see you're experiencing sharp pain in",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 12,
+            "correct_diagnosis": "URTI",
+            "base_model": {
+                "last_response": "Considering the hot flashes, nighttime sweating, and the fact that you're not experiencing any other symptoms like fever or palpitations, I'm going to take a closer look at the possibility of a condition related to hormonal changes. However, since you mentioned you're not experiencing any changes in your menstrual cycle, I'd like to explore other possibilities.\n\nGiven the sudden onset of symptoms 2 weeks ago, I'm going to consider a condition that can cause hot flashes and sweating in both men and women. \n\nDIAGNOSIS: Thyrotoxic Crisis",
+                "predicted_diagnosis": "Thyrotoxic Crisis",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Increased sweating\", \"confirmed_symptoms\": [\"Increased sweating\", \"Sweating\"], \"ruled_out_symptoms\": [\"Pain in tonsils\", \"Cough\", \"Asthma\", \"Bronchodilator use\", \"History of heart attack\", \"Angina\", \"Head trauma\", \"Migraine\", \"Family history of migraines\", \"Pain in forehead\", \"Pain in thyroid cartilage\", \"Pain in pharynx\", \"Pain in pharynx\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"HIV (initial infection)\", \"SLE\", \"Influenza\", \"Pneumonia\", \"Acute rhinosinusitis\", \"Acute otitis media\", \"Acute laryngitis\"], \"clinical_reasoning\": \"The patient has denied pain in the pharynx, which further rules out certain conditions like acute laryngitis. The next step is to determine if the patient is experiencing pain in the thyroid cartilage to further refine the differential diagnoses.\", \"next_step_objective\": \"Determine if the patient is experiencing pain in the thyroid cartilage.\", \"action_type\": \"question\"}I see. Can you tell me if you are experiencing pain in your thyroid cartilage?",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 13,
+            "correct_diagnosis": "Anemia",
+            "base_model": {
+                "last_response": "I think I have a good idea of what might be going on. \n\nDIAGNOSIS: Hypotension (low blood pressure) possibly due to NOACs.",
+                "predicted_diagnosis": "Hypotension (low blood pressure) possibly due to NOACs.",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Feeling slightly dizzy or lightheaded\", \"confirmed_symptoms\": [\"Dizziness\", \"Lightheadedness\"], \"ruled_out_symptoms\": [\"Pain\", \"Shortness of breath\", \"Difficulty breathing\", \"Anemia\", \"Asthma\", \"Bronchodilator use\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Panic attack\", \"Localized edema\", \"Acute otitis media\", \"Acute laryngitis\", \"Stable angina\", \"Unstable angina\", \"Bronchospasm / acute asthma exacerbation\"], \"clinical_reasoning\": \"Patient denies a history of asthma and bronchodilator use, which helps rule out asthma-related causes of dizziness. Next, need to determine if the patient is experiencing any pain and its location to further refine the differential diagnoses.\", \"next_step_objective\": \"Determine if the patient is experiencing any pain and its location\", \"action_type\": \"question\"}Do you currently feel any pain, and if so, where is it located?",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 14,
+            "correct_diagnosis": "Larygospasm",
+            "base_model": {
+                "last_response": "Considering your symptoms and the fact that you're not a smoker, I'm going to take a closer look at other possibilities. The squeaky sound when inhaling, shortness of breath, and the absence of other symptoms like coughing or voice changes, makes me think of a condition that affects the trachea. I'm going to take a step back and consider all the information. \n\nDIAGNOSIS: Tracheal Stenosis",
+                "predicted_diagnosis": "Tracheal Stenosis",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"High pitched sound when breathing in\", \"confirmed_symptoms\": [\"High pitched sound when breathing in\", \"Breathlessness\"], \"ruled_out_symptoms\": [\"Asthma\", \"Bronchodilator use\", \"Pain\", \"Gastroesophageal reflux\", \"Recent travel out of the country\", \"Chronic sinusitis\", \"Heart failure\", \"COPD\", \"Tonsillar pain\", \"Pharyngeal pain\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Larygospasm\", \"Croup\", \"Acute laryngitis\", \"Epiglottitis\", \"Bronchiolitis\", \"Pulmonary edema\", \"Acute asthma exacerbation\"], \"clinical_reasoning\": \"The patient does not have pharyngeal pain, which helps to rule out conditions like pharyngitis. The high-pitched sound when breathing in, combined with the absence of other symptoms, points towards Larygospasm as the most likely diagnosis.\", \"next_step_objective\": \"Final diagnosis\", \"action_type\": \"diagnosis\"}DIAGNOSIS: Larygospasm",
+                "predicted_diagnosis": "Larygospasm",
+                "correct": true
+            }
+        },
+        {
+            "patient_id": 15,
+            "correct_diagnosis": "URTI",
+            "base_model": {
+                "last_response": "Considering your recent contact with someone with similar symptoms, difficulty breathing through your nose, postnasal drip, and the absence of fever, sore throat, fatigue, facial pressure, loss of taste or smell, COVID-19 testing, yellow or green nasal discharge, past allergies, and the use of nasal decongestants or antihistamines, I'm going to take a more specific guess: \n\nDIAGNOSIS: Allergic Rhinitis",
+                "predicted_diagnosis": "Allergic Rhinitis",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Nasal congestion or clear runny nose\", \"confirmed_symptoms\": [\"Nasal congestion\", \"Clear runny nose\", \"Symptoms duration of 3 days\", \"No pain\", \"No cough\", \"No asthma\", \"No bronchodilator use\", \"No rash\", \"No itching\", \"No forehead pain\", \"No pain in the nose or around it\", \"No pain in the cheek\"], \"ruled_out_symptoms\": [\"Fever\", \"Asthma\", \"Bronchodilator use\", \"Cough\", \"History of allergies\", \"Travel out of the country in the last 4 weeks\", \"Pain\", \"Rash\", \"Itching\", \"Forehead pain\", \"Cheek pain\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"URTI\", \"Acute rhinosinusitis\", \"Influenza\", \"Bronchitis\", \"Pneumonia\", \"Chronic rhinosinusitis\", \"Allergic sinusitis\"], \"clinical_reasoning\": \"The patient's symptoms are consistent with an upper respiratory tract infection (URTI).\", \"next_step_objective\": \"Final diagnosis\", \"action_type\": \"diagnosis\"}DIAGNOSIS: URTI",
+                "predicted_diagnosis": "URTI",
+                "correct": true
+            }
+        },
+        {
+            "patient_id": 16,
+            "correct_diagnosis": "URTI",
+            "base_model": {
+                "last_response": "The presence of tender points is a key diagnostic criterion for fibromyalgia. Based on your symptoms of diffuse muscle pain, general body ache, dull, aching sensation, and tender points, I'm confident in my diagnosis.\n\nDIAGNOSIS: Fibromyalgia",
+                "predicted_diagnosis": "Fibromyalgia",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Diffuse muscle pain\", \"confirmed_symptoms\": [\"Diffuse muscle pain\"], \"ruled_out_symptoms\": [\"Head trauma\", \"Fever\", \"Asthma\", \"Bronchodilator use\", \"History of heart attack\", \"Angina\", \"History of pericarditis\", \"Rheumatoid Arthritis\", \"Chronic kidney failure\", \"High blood pressure\", \"Blood pressure medications\", \"Recent international travel\", \"Pain in left breast\", \"Pain in right breast\", \"Pain in left scapula\", \"Pain in right scapula\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"SLE\", \"Myasthenia gravis\", \"Influenza\", \"Sarcoidosis\", \"Acute pulmonary edema\", \"Myocarditis\", \"Acute dystonic reactions\"], \"clinical_reasoning\": \"The patient has diffuse muscle pain and has ruled out several potential causes. The next step is to determine if the patient is experiencing pain in the right scapula to further refine the differential diagnoses.\", \"next_step_objective\": \"Determine if the patient is experiencing pain in the right scapula\", \"action_type\": \"question\"}Do you feel any pain in your right scapula?",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 17,
+            "correct_diagnosis": "Chronic rhinosinusitis",
+            "base_model": {
+                "last_response": "That helps to rule out some neurodegenerative causes. Considering your symptoms, I'm going to take a closer look at a condition that can cause a gradual loss of smell without other symptoms. \n\nDIAGNOSIS: Idiopathic Olfactory Loss",
+                "predicted_diagnosis": "Idiopathic Olfactory Loss",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Loss of sense of smell\", \"confirmed_symptoms\": [\"Loss of sense of smell\"], \"ruled_out_symptoms\": [\"Pain around the eye or temple area\", \"History of asthma\", \"Use of bronchodilator\", \"Nasal polyps\", \"History of gastroesophageal reflux\", \"History of stroke\", \"Deviated nasal septum\", \"History of pneumonia\", \"Nasal congestion\", \"Clear runny nose\", \"Pain in the cheek area\", \"Pain in the forehead\", \"Pain in the temple area\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Allergic sinusitis\", \"Acute rhinosinusitis\", \"Chronic rhinosinusitis\", \"Influenza\", \"Pneumonia\", \"SLE\", \"Cluster headache\"], \"clinical_reasoning\": \"Patient denies pain in the forehead. Next, need to determine if the patient is experiencing pain in the temple area to further refine the differential diagnoses.\", \"next_step_objective\": \"Determine if the patient is experiencing pain in the temple area\", \"action_type\": \"question\"}Do you feel any pain in your temple area?",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 18,
+            "correct_diagnosis": "Bronchitis",
+            "base_model": {
+                "last_response": "Considering your age, symptoms, and lack of other complicating factors, I'm going to take a confident stance. \n\nDIAGNOSIS: Herniated Disc",
+                "predicted_diagnosis": "Herniated Disc",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Pain in the lower chest area\", \"confirmed_symptoms\": [\"Sharp pain in lower chest\", \"Sudden onset of pain\", \"Pain on the right side of lower chest\", \"Pleuritic chest pain\"], \"ruled_out_symptoms\": [], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Spontaneous pneumothorax\", \"Spontaneous rib fracture\", \"Pneumonia\", \"Acute COPD exacerbation / infection\", \"Bronchitis\", \"Unstable angina\", \"Acute laryngitis\"], \"clinical_reasoning\": \"The patient's pain is pleuritic in nature, which is consistent with conditions such as spontaneous pneumothorax or rib fracture. Further characterization is needed to narrow down the differential.\", \"next_step_objective\": \"Determine if the patient has a history of asthma or bronchodilator use\", \"action_type\": \"question\"}Does the pain get worse when you take a deep breath or cough? Also, have you ever had asthma or have you ever had to use a bronchodilator in the past?",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 19,
+            "correct_diagnosis": "Panic attack",
+            "base_model": {
+                "last_response": "DIAGNOSIS: Panic Attack",
+                "predicted_diagnosis": "Panic Attack",
+                "correct": true
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Pain in the throat\", \"confirmed_symptoms\": [\"Pain in the throat\", \"Choking sensation\", \"Shortness of breath\", \"Choking\"], \"ruled_out_symptoms\": [\"Recent contact with a person with similar symptoms\", \"History of gastroesophageal reflux\", \"History of asthma\", \"Use of bronchodilator\", \"Recent travel out of the country\", \"Diagnosis of obstructive sleep apnea (OSA)\", \"Family history of myasthenia gravis\", \"Diagnosis of chronic sinusitis\", \"Family history of asthma\", \"History of pericarditis\", \"Family history of pneumothorax\", \"Diagnosis of chronic sinusitis\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Acute laryngitis\", \"Epiglottitis\", \"Bronchospasm / acute asthma exacerbation\", \"Acute pulmonary edema\", \"Pulmonary embolism\", \"Acute COPD exacerbation / infection\", \"Larygospasm\"], \"clinical_reasoning\": \"The patient has confirmed symptoms of pain in the throat and choking sensation, which are consistent with Acute laryngitis. No other conditions in the differential diagnoses list have a higher likelihood based on the current information.\", \"next_step_objective\": \"Final diagnosis\", \"action_type\": \"diagnosis\"}DIAG",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 20,
+            "correct_diagnosis": "Pulmonary embolism",
+            "base_model": {
+                "last_response": "I think I have a more specific diagnosis. Given your symptoms of coughing up blood, difficulty breathing, chest pain, and weight loss, along with the absence of fever and chills, I'm going to take a step further. \n\nDIAGNOSIS: Lung Cancer",
+                "predicted_diagnosis": "Lung Cancer",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Coughing up blood\", \"confirmed_symptoms\": [\"Hemoptysis\", \"Cough\"], \"ruled_out_symptoms\": [\"Fatigue\", \"History of sexually transmitted infections\", \"Asthma\", \"Bronchodilator use\", \"History of pericarditis\", \"History of pneumonia\", \"History of head trauma\", \"Rheumatoid Arthritis\", \"Family history of Rheumatoid Arthritis\", \"Family history of allergies, hay fever, or eczema\", \"Gastroesophageal reflux\", \"Family history of Rheumatoid Arthritis\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Pulmonary embolism\", \"Tuberculosis\", \"Bronchiectasis\", \"Pulmonary neoplasm\", \"Acute pulmonary edema\", \"Whooping cough\", \"Pneumonia\"], \"clinical_reasoning\": \"Patient denies a family history of Rheumatoid Arthritis. Next, assess for a history of Rheumatoid Arthritis to further refine the differential diagnoses.\", \"next_step_objective\": \"Assess for a history of Rheumatoid Arthritis\", \"action_type\": \"question\"}Have you been diagnosed with Rheumatoid Arthritis?",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 21,
+            "correct_diagnosis": "Spontaneous pneumothorax",
+            "base_model": {
+                "last_response": "Considering your symptoms of chest pain at rest, radiation to the center of the chest, worsening with movement or deep breathing, and occurring after periods of rest or inactivity, I'm going to take a confident step. \n\nDIAGNOSIS: Angina",
+                "predicted_diagnosis": "Angina",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Chest pain at rest\", \"confirmed_symptoms\": [\"Chest pain at rest\"], \"ruled_out_symptoms\": [\"Radiating chest pain\", \"Localized lower chest pain\", \"Localized upper chest pain\", \"Chest pain localized to the breast area\", \"Asthma\", \"Bronchodilator use\", \"COPD\", \"History of heart attack\", \"Angina\", \"Cough\", \"History of COPD\", \"Pain in the breast area\", \"Pain in the lower chest\", \"Pain in the upper chest\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Pulmonary embolism\", \"Pneumonia\", \"Costochondritis\", \"Acute myocardial infarction\", \"Unstable angina\", \"Stable angina\", \"Bronchitis\"], \"clinical_reasoning\": \"The patient has denied pain in the breast area, which helps to rule out certain conditions. The next step is to determine if the patient is experiencing pain in the lower chest, which can help refine the differential diagnoses further.\", \"next_step_objective\": \"Determine if the patient is experiencing pain in the lower chest\", \"action_type\": \"question\"}Do you feel any pain in your lower chest?",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 22,
+            "correct_diagnosis": "Influenza",
+            "base_model": {
+                "last_response": "Based on the information provided, it seems like you have a mild, non-specific cough that started 2 days ago without any other symptoms. I'm going to take a guess that it might be a viral upper respiratory tract infection, but I need a bit more information to be certain. However, I'm going to take a chance and say: \n\nDIAGNOSIS: Viral Upper Respiratory Tract Infection",
+                "predicted_diagnosis": "Viral Upper Respiratory Tract Infection",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Cough with mucus production\", \"confirmed_symptoms\": [\"Cough with mucus\", \"Cough\"], \"ruled_out_symptoms\": [\"Asthma\", \"Bronchodilator use\", \"COPD\", \"History of heart attack\", \"Angina\", \"History of stroke\", \"Gastroesophageal reflux\", \"Travel out of the country in the last 4 weeks\", \"COPD\", \"History of pneumonia\", \"Bronchodilator use\", \"History of COPD\", \"Asthma\", \"Bronchodilator use\", \"History of COPD\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Bronchitis\", \"Influenza\", \"Pneumonia\", \"Acute rhinosinusitis\", \"Chronic rhinosinusitis\", \"Bronchospasm / acute asthma exacerbation\", \"Acute COPD exacerbation / infection\"], \"clinical_reasoning\": \"The patient has a cough that produces mucus, which is consistent with several respiratory conditions. The patient has ruled out asthma and bronchodilator use, and has also ruled out a history of COPD. Next, need to determine if the patient has a history of pneumonia to further refine the differential diagnoses.\", \"next_step_objective\": \"Determine if the patient has a history of pneumonia\", \"action_type\": \"question\"}",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 23,
+            "correct_diagnosis": "Panic attack",
+            "base_model": {
+                "last_response": "These symptoms, along with the rapid heartbeat, are consistent with a panic attack. I'm going to take a step back and consider the overall picture. \n\nDIAGNOSIS: Panic Disorder",
+                "predicted_diagnosis": "Panic Disorder",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Palpitations\", \"confirmed_symptoms\": [\"Palpitations\", \"Tachycardia\"], \"ruled_out_symptoms\": [\"Recent travel out of the country\", \"Shortness of breath\", \"Difficulty breathing\", \"Dizziness\", \"Lightheadedness\", \"Anxiety\", \"Shortness of breath with minimal exertion\", \"Pain in the left breast\", \"Pain in the tonsils\", \"Pain in the throat or pharynx\", \"Pain in the pharynx\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"PSVT\", \"Atrial fibrillation\", \"Acute otitis media\", \"Acute pulmonary embolism\", \"Acute myocarditis\", \"Acute dystonic reactions\", \"Acute laryngitis\"], \"clinical_reasoning\": \"Patient denies pain in the pharynx, which helps rule out certain conditions. Next, need to determine if the patient is experiencing pain in the tonsils to further narrow down the differential diagnoses.\", \"next_step_objective\": \"Determine if the patient is experiencing pain in the tonsils\", \"action_type\": \"question\"}Do you feel any pain in your tonsils?",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        },
+        {
+            "patient_id": 24,
+            "correct_diagnosis": "Influenza",
+            "base_model": {
+                "last_response": "Based on your symptoms of sore throat, difficulty swallowing, fever, and the fact that it started 2 days ago, I'm going to take a closer look. \n\nDIAGNOSIS: Tonsillitis",
+                "predicted_diagnosis": "Tonsillitis",
+                "correct": false
+            },
+            "sft_model": {
+                "last_response": "{\"patient_profile\": \"\", \"chief_complaint\": \"Sore throat\", \"confirmed_symptoms\": [\"Sore throat\", \"Pharyngeal pain\"], \"ruled_out_symptoms\": [\"Cough\", \"Travel out of the country in the last 4 weeks\"], \"medical_history_and_risk_factors\": [], \"differential_diagnoses\": [\"Viral pharyngitis\", \"URTI\", \"Influenza\", \"Acute rhinosinusitis\", \"Bronchitis\", \"Pneumonia\", \"Acute otitis media\"], \"clinical_reasoning\": \"The patient has a sore throat and has not traveled out of the country recently. The absence of a cough helps rule out some respiratory conditions. The next step is to determine if the patient has any other symptoms that could help narrow down the differential diagnoses.\", \"next_step_objective\": \"Determine if the patient has any other symptoms such as fever, difficulty swallowing, or swollen lymph nodes\", \"action_type\": \"question\"}Thank you for letting me know you do not have a cough. Can you tell me if you are experiencing any other symptoms such as fever, difficulty swallowing, or swollen lymph nodes?",
+                "predicted_diagnosis": "None",
+                "correct": false
+            }
+        }
+    ]
+}

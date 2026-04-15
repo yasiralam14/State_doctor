@@ -1,0 +1,105 @@
+# ============================================================
+# Large Model Weights & Adapters (too large for GitHub ~14GB+)
+# ============================================================
+*.safetensors
+*.bin
+*.pt
+*.pth
+training_args.bin
+
+# Model directories
+meta3.18b-state-tracker-finetuned/
+meta3.18b-state-tracker-merged/
+meta3.18b-state-tracker-merged-grpo/
+meta3.18b-state-tracker-merged-grpo-final/
+meta3.18b-state-tracker-grpo/
+meta3.18b-state-tracker-grpo-final/
+
+# Keep config files inside model dirs (adapter_config, tokenizer, etc.)
+!meta3.18b-state-tracker-finetuned/adapter_config.json
+!meta3.18b-state-tracker-finetuned/tokenizer_config.json
+!meta3.18b-state-tracker-finetuned/special_tokens_map.json
+!meta3.18b-state-tracker-finetuned/chat_template.jinja
+
+# ============================================================
+# Large Raw Data Files (DDXPlus - download separately)
+# ============================================================
+release_train_patients.csv
+release_test_patients.csv
+release_validate_patients.csv
+
+# ============================================================
+# Large Generated Datasets (can be regenerated)
+# ============================================================
+multi_turn_dataset.jsonl
+multi_turn_dataset.json
+modified_multi_turn_dataset.json
+no_diff_multi_turn.json
+corrected_multi_turn_dataset.json
+formatted_processed_data.json
+processed_dataset.json
+
+# Zip archives
+*.zip
+
+# ============================================================
+# Intermediate / Working Datasets (keep small ones)
+# ============================================================
+# Keep: release_conditions.json, release_evidences.json, model_state.json
+# Keep: rl_dataset.json (8MB - ok), sft_evaluation_logs.json, base_evaluation_logs.json
+
+# ============================================================
+# Python Cache
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+
+# ============================================================
+# Jupyter Notebooks checkpoints
+# ============================================================
+.ipynb_checkpoints/
+
+# ============================================================
+# Weights & Biases
+# ============================================================
+wandb/
+
+# ============================================================
+# Unsloth compiled cache
+# ============================================================
+unsloth_compiled_cache/
+
+# ============================================================
+# macOS artifacts
+# ============================================================
+__MACOSX/
+.DS_Store
+
+# ============================================================
+# Environment
+# ============================================================
+.env
+*.env
+venv/
+env/
+.venv/
+
+# ============================================================
+# Editor / IDE
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ============================================================
+# Logs (keep the actual log file, ignore nohup etc.)
+# ============================================================
+nohup.out

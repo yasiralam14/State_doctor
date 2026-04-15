@@ -1,0 +1,10 @@
+nohup: ignoring input
+wandb: Appending key for api.wandb.ai to your netrc file: /home/salam4/.netrc
+wandb: Currently logged in as: yasir-alam14 to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.23.1
+wandb: Run data is saved locally in /home/salam4/state_llms/state_doctor/wandb/run-20260328_014441-6m3c45tj
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run qwen3-8b-sft-qlora
+wandb: ⭐️ View project at https://wandb.ai/yasir-alam14/state-tracking-llm
+wandb: 🚀 View run at https://wandb.ai/yasir-alam14/state-tracking-llm/runs/6m3c45tj
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]

@@ -1,0 +1,346 @@
+nohup: ignoring input
+Loading DDXPlus dataset...
+Loading Base Model...
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:02<00:08,  2.16s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:05<00:07,  2.61s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:07<00:05,  2.75s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:10<00:02,  2.60s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:10<00:00,  1.72s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:10<00:00,  2.10s/it]
+Loading SFT Model...
+Loading SFT Model...
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:07,  1.93s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:04<00:06,  2.33s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:07<00:04,  2.46s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:09<00:02,  2.33s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.55s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.89s/it]
+/home/salam4/miniconda3/envs/ht_hvae/lib/python3.10/site-packages/peft/tuners/tuners_utils.py:1225: UserWarning: Model has `tie_word_embeddings=True` and a tied layer is part of the adapter, but `ensure_weight_tying` is not set to True. This can lead to complications, for example when merging the adapter or converting your model to formats other than safetensors. Check the discussion here: https://github.com/huggingface/peft/issues/2777
+  warnings.warn(msg)
+Starting evaluation...
+
+================================================================================
+PATIENT ID: 0 | TRUE DIAGNOSIS: GERD
+================================================================================
+
+--- BASE MODEL CONVERSATION ---
+[Turn 0] Patient: Do you have a cough?
+[Turn 1] Base Doctor: Yes.<|im_end|>
+[Turn 1] Patient: No.<|im_end|>
+[Turn 2] Base Doctor: Does the cough produce phlegm?<|im_end|>
+[Turn 2] Patient: No.<|im_end|>
+[Turn 3] Base Doctor: Does the cough occur with a sore throat?<|im_end|>
+[Turn 3] Patient: No.<|im_end|>
+[Turn 4] Base Doctor: Do you have a fever?<|im_end|>
+[Turn 4] Patient: No.<|im_end|>
+[Turn 5] Base Doctor: Do you have any shortness of breath or difficulty breathing?<|im_end|>
+[Turn 5] Patient: No.<|im_end|>
+[Turn 6] Base Doctor: Do you have any recent exposure to allergens or irritants?<|im_end|>
+[Turn 6] Patient: No.<|im_end|>
+[Turn 7] Base Doctor: DIAGNOSIS: Gastroesophageal Reflux Disease (GERD)<|im_end|>
+
+--- SFT MODEL CONVERSATION ---
+[Turn 0] Patient: Do you have a cough?
+[Turn 1] SFT Doctor: I see. Can you tell me what brings you to the doctor today?<|agent_end|><|im_end|>
+[Turn 1] Patient: I have pain in my stomach.<|im_end|>
+[Turn 2] SFT Doctor: I see you have pain in your stomach. Can you describe the pain for me? Is it sharp, dull, cramping, or something else?<|agent_end|><|im_end|>
+[Turn 2] Patient: Dull.<|im_end|>
+[Turn 3] SFT Doctor: It seems like you're describing a type of pain. Could you tell me more about the pain you're experiencing? Is it related to your reason for consulting today?<|agent_end|><|im_end|>
+[Turn 3] Patient: Yes.<|im_end|>
+[Turn 4] SFT Doctor: Thank you for confirming. Could you please tell me what brings you to the clinic today?<|im_end|>
+[Turn 4] Patient: I have pain in my upper abdomen. The pain is a burning sensation that starts in my stomach and goes up into my throat, and I have a bitter taste in my mouth. The pain has been present for about a week. I am not significantly
+[Turn 5] SFT Doctor: Based on your description, you are experiencing a burning pain in your upper abdomen that radiates to your throat, along with a bitter taste in your mouth. This could be indicative of a condition such as gastroesophageal reflux disease (GERD). To better understand your symptoms and rule out other possibilities, I would like to ask a few more questions. Do you have any other symptoms such as nausea, vomiting, or difficulty swallowing?<|agent_end|><|im_end|>
+[Turn 5] Patient: No.<|im_end|>
+[Turn 6] SFT Doctor: It seems there was a misunderstanding. Could you please tell me what brings you to the clinic today?<|im_end|>
+[Turn 6] Patient: I have upper abdominal pain that comes and goes. The pain is a burning sensation that starts in my stomach and goes up into my throat, and it is associated with a bitter taste in my mouth. The pain is mild to moderate. It does not
+[Turn 7] SFT Doctor: I see. The pain you're describing sounds like it could be related to your stomach or esophagus. Can you tell me if the pain is worse after eating or lying down?<|agent_end|><|im_end|>
+[Turn 7] Patient: No.<|im_end|>
+[Turn 8] SFT Doctor: I see. Could you please tell me what brings you to the doctor today?<|im_end|>
+[Turn 8] Patient: I have pain in my upper abdomen. It is a burning sensation that starts in my stomach and goes up into my throat, and is associated with a bitter taste in my mouth. The pain is moderate in intensity. It does not radiate to another
+[Turn 9] SFT Doctor: Based on your description, it sounds like you may be experiencing symptoms of a condition such as GERD (gastroesophageal reflux disease) or possibly a peptic ulcer. I will need more information to narrow down the differential diagnoses.
+
+Does the pain get worse after eating or lying down?<|im_end|>
+[Turn 9] Patient: Yes.<|im_end|>
+[Turn 10] SFT Doctor: I see. Could you please tell me what brings you in to see the doctor today?<|im_end|>
+[Turn 10] Patient: I have pain in my stomach. It feels burning and is worse when I lie down.<|im_end|>
+[Turn 11] SFT Doctor: The burning pain in your stomach that worsens when lying down could be related to a variety of conditions, including gastritis, peptic ulcer disease, or gastroesophageal reflux disease (GERD). To better understand your symptoms, can you tell me if you have any other symptoms such as nausea, vomiting, or a history of heartburn?<|agent_end|><|im_end|>
+[Turn 11] Patient: No.<|im_end|>
+[Turn 12] SFT Doctor: It seems there was a mix-up. Could you please tell me why you are consulting today? Is there a specific reason you are reaching out?<|agent_end|><|im_end|>
+[Turn 12] Patient: I am consulting today because I am experiencing persistent upper abdominal pain that radiates to my back. The pain is described as a burning sensation, sometimes with a bitter taste in my mouth. It has been ongoing for about two weeks. I am not significantly
+[Turn 13] SFT Doctor: Thank you for your description. I understand you are experiencing persistent upper abdominal pain that radiates to your back, described as a burning sensation, sometimes with a bitter taste in your mouth. Can you tell me if the pain is worse after eating or lying down?<|agent_end|><|im_end|>
+[Turn 13] Patient: Yes, the pain is worse after eating.<|im_end|>
+[Turn 14] SFT Doctor: The pain worsening after eating suggests a possible gastrointestinal issue. Could you describe the nature of the pain? Is it sharp, dull, or burning?<|agent_end|><|im_end|>
+[Turn 14] Patient: Burning.<|im_end|>
+[Turn 15] SFT Doctor: Can you describe the burning sensation you're experiencing? Is it in a specific location or more generalized?<|agent_end|><|im_end|>
+[Turn 15] Patient: The burning sensation starts in the stomach and goes up into the throat, and it is associated with a bitter taste in the mouth. It is localized to the upper abdomen and chest.<|im_end|>
+[Turn 16] SFT Doctor: Based on your description, it sounds like you are experiencing symptoms of heartburn and possibly GERD. To better understand your condition, can you tell me if you have any other symptoms such as regurgitation, difficulty swallowing, or a feeling of discomfort or burning in the stomach?<|agent_end|><|im_end|>
+[Turn 16] Patient: No.<|im_end|>
+[Turn 17] SFT Doctor: It seems there was a bit of confusion. Could you please tell me what brings you in to see the doctor today?<|im_end|>
+[Turn 17] Patient: I have pain in my stomach. It feels burning and is worse when I lie down. I also have a bitter taste in my mouth. The pain started a few days ago. I am not significantly overweight. I do not drink alcohol excessively. I
+[Turn 18] SFT Doctor: Based on your description, the burning stomach pain that worsens when lying down and the bitter taste in your mouth are concerning for a possible condition like **GERD (Gastroesophageal Reflux Disease)**. However, we need more information to rule out other possibilities.
+
+Do you have any other symptoms such as nausea, vomiting, or difficulty swallowing? Also, do you have a history of heartburn or acid reflux in the past?<|agent_end|><|im_end|>
+[Turn 18] Patient: No  
+No history of heartburn or acid reflux<|im_end|>
+[Turn 19] SFT Doctor: Thank you for that information. Can you tell me what brings you in to see the doctor today?<|im_end|>
+[Turn 19] Patient: I have pain in my upper abdomen. It is a burning sensation that starts in my stomach and goes up into my throat, and I have a bitter taste in my mouth. The pain has been present for a few weeks. I am not significantly overweight
+[Turn 20] SFT Doctor: Based on your description, the burning sensation in your upper abdomen that goes up into your throat and the bitter taste in your mouth could be related to a condition called **GERD (Gastroesophageal Reflux Disease)**. However, we need more information to confirm this and rule out other possibilities. 
+
+Can you tell me if you have any other symptoms, such as difficulty swallowing, a feeling of discomfort or burning in your throat, or if the pain is worse when lying down?<|im_end|>
+[Turn 20] Patient: No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.
+[Turn 21] SFT Doctor: It seems there might be some confusion. Could you please clarify what you are asking or what symptoms you are experiencing? I am here to help you with your medical evaluation.<|im_end|>
+[Turn 21] Patient: I am experiencing pain in my upper abdomen. The pain is a burning sensation that starts in my stomach and goes up into my throat, and is associated with a bitter taste in my mouth. The pain is moderate in intensity. It does not radiate
+[Turn 22] SFT Doctor: Based on your description, the burning sensation in your upper abdomen that radiates up into your throat and is associated with a bitter taste in your mouth suggests a possible gastrointestinal issue. Could you tell me if you are also experiencing any nausea, vomiting, or difficulty swallowing?<|agent_end|><|im_end|>
+[Turn 22] Patient: No.<|im_end|>
+[Turn 23] SFT Doctor: I see. Can you tell me what brings you to the doctor today?<|im_end|>
+[Turn 23] Patient: I have pain in my upper abdomen. It is a burning sensation that starts in my stomach and goes up into my throat, and I have a bitter taste in my mouth. The pain has been present for a few weeks. I am not significantly overweight
+[Turn 24] SFT Doctor: Based on your symptoms, I believe you may be experiencing symptoms of gastroesophageal reflux disease (GERD). However, I need more information to rule out other conditions. Do you have any other symptoms such as nausea, vomiting, or difficulty swallowing?<|agent_end|><|im_end|>
+[Turn 24] Patient: No.<|im_end|>
+[Turn 25] SFT Doctor: I see. Could you please tell me what brings you in to see the doctor today?<|im_end|>
+[Turn 25] Patient: I have pain in my upper abdomen. It is a burning sensation that starts in my stomach and goes up into my throat, and I have a bitter taste in my mouth. The pain is constant and has been present for about a week. I am
+[Turn 26] SFT Doctor: I see you are experiencing a burning sensation in your upper abdomen that goes up into your throat, along with a bitter taste in your mouth. This has been constant for about a week. Could you tell me if you are also experiencing any nausea or vomiting?<|agent_end|><|im_end|>
+[Turn 26] Patient: No.<|im_end|>
+[Turn 27] SFT Doctor: It seems there was a mix-up. Could you please tell me why you are consulting today? Is there something specific that is concerning you?<|agent_end|><|im_end|>
+[Turn 27] Patient: I am consulting today because I am experiencing persistent upper abdominal pain that radiates to my back. The pain is a constant burning sensation, and it started abruptly a few days ago. I also have a bitter taste in my mouth and feel nauseous.
+[Turn 28] SFT Doctor: Thank you for your description. To help narrow down the possible causes of your symptoms, can you tell me if you have any other symptoms such as fever, weight loss, or changes in bowel habits?<|agent_end|><|im_end|>
+[Turn 28] Patient: No.<|im_end|>
+[Turn 29] SFT Doctor: I see. Could you please tell me why you are consulting with a healthcare provider today?<|agent_end|><|im_end|>
+[Turn 29] Patient: I am consulting because I have been experiencing persistent upper abdominal pain that radiates to my back.<|im_end|>
+[Turn 30] SFT Doctor: Thank you for sharing that. Can you describe the nature of the pain? Is it sharp, dull, or aching?<|agent_end|><|im_end|>
+[Turn 30] Patient: Dull.<|im_end|>
+[Turn 31] SFT Doctor: Can you describe the dull pain you're experiencing? Where is it located and what makes it better or worse?<|agent_end|><|im_end|>
+[Turn 31] Patient: The pain is dull and located in the upper abdomen. It is worse when lying down and alleviated when sitting up.<|im_end|>
+[Turn 32] SFT Doctor: Based on the information provided, the pain is dull and located in the upper abdomen, worsening when lying down and alleviated when sitting up. This could suggest conditions such as gastritis, peptic ulcer disease, or possibly even a hiatal hernia. To better understand the nature of your symptoms, could you tell me if you are experiencing any nausea or vomiting?<|agent_end|><|im_end|>
+[Turn 32] Patient: No.<|im_end|>
+[Turn 33] SFT Doctor: It seems there was a miscommunication. Could you please clarify your chief complaint or the reason you are consulting today?<|agent_end|><|im_end|>
+[Turn 33] Patient: I am experiencing pain in my upper abdomen.<|im_end|>
+[Turn 34] SFT Doctor: I see you're experiencing pain in your upper abdomen. Can you describe the pain for me? Is it sharp, dull, or aching? Also, where exactly is the pain located?<|agent_end|><|im_end|>
+[Turn 34] Patient: Dull. Under the ribs on the right side.<|im_end|>
+[Turn 35] SFT Doctor: I see you're experiencing pain under the ribs on the right side. Can you describe the nature of the pain? Is it sharp, dull, or aching? Also, can you tell me about your chief complaint or why you're consulting today?<|agent_end|><|im_end|>
+[Turn 35] Patient: Dull and aching. My chief complaint is pain under the right rib cage.<|im_end|>
+[Turn 36] SFT Doctor: I see you're experiencing pain under the right rib cage. Can you describe the nature of the pain? Is it sharp, dull, or aching? Also, have you noticed any swelling or rash on your forehead?<|agent_end|><|im_end|>
+[Turn 36] Patient: Dull and aching. No swelling or rash on the forehead.<|im_end|>
+[Turn 37] SFT Doctor: Thank you for your response. Could you please describe the location of the pain and any other symptoms you are experiencing?<|agent_end|><|im_end|>
+[Turn 37] Patient: The pain is in the upper abdomen. It is a burning sensation that starts in the stomach and goes up into the throat, accompanied by a bitter taste in the mouth. The pain radiates to the chest. I also have nausea and a feeling of
+[Turn 38] SFT Doctor: Based on your description, the burning sensation in the upper abdomen that radiates to the chest and is accompanied by a bitter taste in the mouth, along with nausea, suggests a possible gastrointestinal issue, such as GERD or gastritis. To better understand your condition, can you tell me if you have any history of heartburn or acid reflux?<|agent_end|><|im_end|>
+[Turn 38] Patient: No.<|im_end|>
+[Turn 39] SFT Doctor: It seems there was a mix-up. Could you please tell me what brings you in today?<|im_end|>
+[Turn 39] Patient: I have pain in my upper abdomen. It's a burning sensation that starts in my stomach and goes up into my throat, and I have a bitter taste in my mouth. The pain has been present for a few weeks. I am not significantly overweight
+[Turn 40] SFT Doctor: Based on your symptoms, it sounds like you may be experiencing symptoms of GERD (Gastroesophageal Reflux Disease). However, we need more information to rule out other conditions. Can you tell me if you have any other symptoms, such as nausea, vomiting, or difficulty swallowing?<|im_end|>
+[Turn 40] Patient: No.<|im_end|>
+[Turn 41] SFT Doctor: It seems there was a mix-up. Could you please tell me why you are consulting today? Is there a specific reason you are feeling unwell or seeking medical attention?<|agent_end|><|im_end|>
+[Turn 41] Patient: I am experiencing pain in my upper abdomen. The pain is burning and occurs after eating. It radiates to my chest and is associated with a bitter taste in my mouth. The pain has been present for about a week. I am not significantly overweight
+[Turn 42] SFT Doctor: Based on your symptoms, the pain in your upper abdomen that radiates to your chest, occurs after eating, and is associated with a bitter taste in your mouth, it is possible that you are experiencing symptoms of **GERD (Gastroesophageal Reflux Disease)**. However, we should also consider other possibilities.
+
+To help narrow down the differential, could you tell me if you have any other symptoms such as nausea, vomiting, or difficulty swallowing?<|agent_end|><|im_end|>
+[Turn 42] Patient: No.<|im_end|>
+[Turn 43] SFT Doctor: I see. Could you please tell me why you are consulting today?<|im_end|>
+[Turn 43] Patient: I am consulting today because I have been experiencing persistent upper abdominal pain that radiates to my back.<|im_end|>
+[Turn 44] SFT Doctor: Thank you for providing that information. Could you describe the nature of the pain? Is it sharp, dull, or aching? Also, does it worsen after eating?<|agent_end|><|im_end|>
+[Turn 44] Patient: Dull. No.<|im_end|>
+[Turn 45] SFT Doctor: It seems there was a bit of confusion. Could you please tell me why you are consulting today? Is there a specific reason or symptom you are concerned about?<|agent_end|><|im_end|>
+[Turn 45] Patient: I am consulting today due to persistent upper abdominal pain that radiates to my chest and is accompanied by a burning sensation and a bitter taste in my mouth.<|im_end|>
+[Turn 46] SFT Doctor: Thank you for your description. Can you tell me more about the pain? When did it start, and has anything made it better or worse?<|agent_end|><|im_end|>
+[Turn 46] Patient: The pain started yesterday. It is in my upper abdomen. It is a dull ache. It is not relieved by anything. It is not worse when lying down.<|im_end|>
+[Turn 47] SFT Doctor: Thank you for the details. Can you tell me if the pain is sharp, dull, or aching? Also, does it radiate to any other part of your body?<|agent_end|><|im_end|>
+[Turn 47] Patient: Dull. No.<|im_end|>
+[Turn 48] SFT Doctor: I see. Could you please tell me what brings you to the doctor today?<|agent_end|><|im_end|>
+[Turn 48] Patient: I have pain in my upper abdomen.<|im_end|>
+[Turn 49] SFT Doctor: I see you have pain in your upper abdomen. Can you describe the pain for me? Is it sharp, dull, or aching? When did it start, and has anything made it better or worse?<|agent_end|><|im_end|>
+[Turn 49] Patient: Dull. It started yesterday. Eating makes it worse.<|im_end|>
+[Turn 50] SFT Doctor: The pain you're describing started yesterday and is exacerbated by eating. Could you tell me more about the location of the pain and any other symptoms you're experiencing?<|agent_end|><|im_end|>
+[Turn 50] Patient: The pain is in the upper abdomen. It started yesterday and is exacerbated by eating. I also feel a burning sensation that starts in my stomach and goes up into my throat, and I have a bitter taste in my mouth. I have not had black
+[Turn 51] SFT Doctor: Based on your description, you are experiencing symptoms that could be related to a gastrointestinal issue, such as GERD or gastritis. To better understand your symptoms and rule out other conditions, can you tell me if you have any history of heartburn, acid reflux, or difficulty swallowing? Also, do you have any history of smoking or alcohol use?<|im_end|>
+[Turn 51] Patient: No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No<|im_end|>
+[Turn 52] SFT Doctor: It seems there was an issue with your response. Could you please clarify your chief complaint or the reason for your visit today?<|agent_end|><|im_end|>
+[Turn 52] Patient: I am experiencing upper abdominal pain.<|im_end|>
+[Turn 53] SFT Doctor: I see you are experiencing upper abdominal pain. Can you describe the nature of the pain? Is it sharp, dull, cramping, or burning?<|agent_end|><|im_end|>
+[Turn 53] Patient: Burning.<|im_end|>
+[Turn 54] SFT Doctor: I see you're experiencing a burning sensation. Could you describe where exactly you're feeling this burning and what else you're experiencing along with it?<|agent_end|><|im_end|>
+[Turn 54] Patient: The burning sensation starts in my stomach and goes up into my throat. I also notice a bitter taste in my mouth.<|im_end|>
+[Turn 55] SFT Doctor: Based on your description, it sounds like you are experiencing symptoms consistent with GERD (gastroesophageal reflux disease). To better understand your condition, can you tell me more about the burning sensation and when it typically occurs?<|agent_end|><|im_end|>
+[Turn 55] Patient: The burning sensation starts in my stomach and goes up into my throat, and it is associated with a bitter taste in my mouth. It typically occurs after eating.<|im_end|>
+[Turn 56] SFT Doctor: Based on your description, it sounds like you are experiencing symptoms of **GERD (Gastroesophageal Reflux Disease)**. The burning sensation in your stomach that goes up into your throat, along with the bitter taste in your mouth, are classic symptoms. This typically occurs after eating, which is consistent with GERD.
+
+To further evaluate and confirm this, we will need to gather more information about your medical history and any other symptoms you may be experiencing. Could you tell me if you have any other symptoms, such as chest pain, difficulty swallowing, or a cough?<|im_end|>
+[Turn 56] Patient: No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.  
+No.
+[Turn 57] SFT Doctor: It seems there was an issue with your response. Could you please clarify what you are asking or what symptoms you are experiencing?<|im_end|>
+[Turn 57] Patient: I am experiencing pain in my upper abdomen. The pain is a burning sensation that starts in my stomach and goes up into my throat, and it is associated with a bitter taste in my mouth. The pain is moderate in intensity. It does not radi
+[Turn 58] SFT Doctor: Based on your description, you are experiencing a burning pain in your upper abdomen that radiates up into your throat and is associated with a bitter taste in your mouth. This could be indicative of a condition such as gastroesophageal reflux disease (GERD). 
+
+To better understand your symptoms, can you tell me if you have any other symptoms such as nausea, vomiting, or difficulty swallowing?<|im_end|>
+[Turn 58] Patient: No.<|im_end|>
+[Turn 59] SFT Doctor: I see. Could you please tell me what brings you to the doctor today?<|im_end|>
+[Turn 59] Patient: I have pain in my stomach. It is a burning sensation that starts in my stomach and goes up into my throat, and it is associated with a bitter taste in my mouth. The pain has been present for a few weeks. I am not significantly
+[Turn 60] SFT Doctor: Based on your description, you are experiencing a burning sensation in your stomach that goes up into your throat, along with a bitter taste in your mouth. This could be related to a condition such as gastroesophageal reflux disease (GERD). Could you tell me more about the timing and triggers of this pain? When does it occur, and are there any specific foods or activities that make it worse?<|agent_end|><|im_end|>
+[Turn 60] Patient: No.<|im_end|>
+[Turn 61] SFT Doctor: It seems like you might have been interrupted. Could you please tell me why you are consulting today?<|im_end|>
+[Turn 61] Patient: I have pain in my upper abdomen. It is a burning sensation that starts in my stomach and goes up into my throat, and is associated with a bitter taste in my mouth. The pain has been present for about a week. I am not significantly
+[Turn 62] SFT Doctor: I see. You're experiencing a burning sensation in your upper abdomen that goes up into your throat, along with a bitter taste in your mouth. This has been going on for about a week. To better understand your symptoms, can you tell me if you have any other symptoms such as nausea, vomiting, or difficulty swallowing?<|agent_end|><|im_end|>
+[Turn 62] Patient: No.<|im_end|>
+[Turn 63] SFT Doctor: It seems there was a bit of confusion. Could you please tell me what brings you in today?<|agent_end|><|im_end|>
+[Turn 63] Patient: I have upper abdominal pain that comes and goes. It feels like a burning sensation. It's been happening for about a week. I'm not significantly overweight. I don't drink alcohol excessively. I don't have a hiatal hernia. I
+[Turn 64] SFT Doctor: Thank you for the information. Can you tell me if the pain is located specifically in the upper middle part of your abdomen, near your stomach? Also, does it get worse after eating?<|agent_end|><|im_end|>
+[Turn 64] Patient: No. The pain is located in the lower abdomen. It does not get worse after eating.<|im_end|>
+[Turn 65] SFT Doctor: The pain is located in the lower abdomen and does not worsen after eating. Can you tell me more about the nature of the pain? Is it sharp, dull, or aching?<|agent_end|><|im_end|>
+[Turn 65] Patient: Dull.<|im_end|>
+[Turn 66] SFT Doctor: Can you describe the dull pain you're experiencing? Is it related to any specific symptom or reason for your visit today?<|agent_end|><|im_end|>
+[Turn 66] Patient: Yes, I experience a dull pain in my upper abdomen. It is related to my reason for consulting. The pain is persistent and has been worsening over the past few days. It does not radiate to another location. The pain is located just below
+[Turn 67] SFT Doctor: I see. The pain is located just below your rib cage. Can you tell me if the pain is sharp, dull, or aching? Also, has anything made the pain better or worse?<|agent_end|><|im_end|>
+[Turn 67] Patient: Dull. Nothing has made it better or worse.<|im_end|>
+[Turn 68] SFT Doctor: It sounds like you're experiencing some discomfort. Can you tell me more about what you're feeling and what brings it on?<|agent_end|><|im_end|>
+[Turn 68] Patient: Yes, I'm experiencing pain. It is a burning sensation in my stomach that goes up into my throat, and I have a bitter taste in my mouth. The pain started gradually over the past week. I am not significantly overweight. I do not
+[Turn 69] SFT Doctor: Based on your description, you are experiencing symptoms that are consistent with gastroesophageal reflux disease (GERD). The burning sensation in your stomach and throat, along with the bitter taste in your mouth, are classic signs of GERD. However, we should continue to gather more information to rule out other conditions. Can you tell me if you have any other symptoms, such as difficulty swallowing or a feeling of discomfort or burning in your chest?<|im_end|>
+[Turn 69] Patient: No.<|im_end|>
+[Turn 70] SFT Doctor: It seems there was a mix-up. Could you please clarify what symptoms or issues you are experiencing? I'll do my best to help you.<|im_end|>
+[Turn 70] Patient: I am experiencing pain in my upper abdomen. The pain is a burning sensation that starts in my stomach and goes up into my throat, and is associated with a bitter taste in my mouth. The pain is moderate in intensity. It does not radiate
+[Turn 71] SFT Doctor: Based on your description, the burning pain in your upper abdomen that radiates up into your throat and is associated with a bitter taste in your mouth suggests a possible gastrointestinal issue. To better understand your symptoms and rule out or confirm potential causes, I will ask you a few more questions. 
+
+First, do you have any history of heartburn or acid reflux?<|im_end|>
+[Turn 71] Patient: No.<|im_end|>
+[Turn 72] SFT Doctor: It seems there was a bit of confusion. Could you please tell me what brings you in to see the doctor today?<|im_end|>
+[Turn 72] Patient: I have pain in my upper abdomen. It is a burning sensation that starts in my stomach and goes up into my throat, and is associated with a bitter taste in my mouth. The pain is moderate in intensity. It does not radiate to another
+[Turn 73] SFT Doctor: The burning sensation in your upper abdomen that goes up into your throat and is associated with a bitter taste in your mouth sounds like symptoms of **GERD (Gastroesophageal Reflux Disease)**. However, we need more information to rule out other conditions.
+
+Does the pain get worse after eating or lying down?<|im_end|>
+[Turn 73] Patient: Yes.<|im_end|>
+[Turn 74] SFT Doctor: I see. Could you please tell me what brings you to the clinic today?<|im_end|>
+[Turn 74] Patient: I have pain in my upper abdomen. It is a burning sensation that starts in my stomach and goes up into my throat, and I have a bitter taste in my mouth. The pain is constant and has been present for about a week. I am
+[Turn 75] SFT Doctor: I see you are experiencing a burning sensation in your upper abdomen that goes up into your throat, along with a bitter taste in your mouth. This has been constant for about a week. Can you tell me if you have any other symptoms, such as nausea, vomiting, or difficulty swallowing?<|agent_end|><|im_end|>
+[Turn 75] Patient: No.<|im_end|>
+[Turn 76] SFT Doctor: It seems there was a mix-up. Could you please tell me what brings you to the clinic today?<|agent_end|><|im_end|>
+[Turn 76] Patient: I have upper abdominal pain that comes and goes. It feels like a burning sensation. It radiates to my chest. The pain is located in the upper middle part of my abdomen. The pain appeared gradually over a week. I am not significantly overweight
+[Turn 77] SFT Doctor: Thank you for the details. Can you tell me if the pain is worse when you eat or if certain foods seem to trigger it?<|agent_end|><|im_end|>
+[Turn 77] Patient: No.<|im_end|>
+[Turn 78] SFT Doctor: It seems like you might have been interrupted. Could you please tell me what brings you to the doctor today?<|agent_end|><|im_end|>
+[Turn 78] Patient: I have pain in my upper abdomen. The pain is burning and radiates to my throat. It started suddenly yesterday. I have a bitter taste in my mouth. I have not had black stools. I am not pregnant. I have a hiatal
+[Turn 79] SFT Doctor: Thank you for the information. You mentioned a bitter taste in your mouth and burning pain in your upper abdomen that radiates to your throat. This could be related to your gastrointestinal system. To better understand your symptoms, can you tell me if you have any history of heartburn or acid reflux?<|agent_end|><|im_end|>
+[Turn 79] Patient: No.<|im_end|>
+[Turn 80] SFT Doctor: It seems there was a mix-up. Could you please clarify what brings you in today? We need to understand your chief complaint to proceed.<|agent_end|><|im_end|>
+[Turn 80] Patient: I have upper abdominal pain that radiates to my back. The pain is a constant burning sensation, and it started suddenly yesterday. I am not significantly overweight. I do not drink alcohol excessively. I do not have a hiatal hernia. I
+[Turn 81] SFT Doctor: Thank you for the details. Can you describe the intensity of the pain on a scale from 1 to 10, where 10 is the most severe?<|agent_end|><|im_end|>
+[Turn 81] Patient: 7<|im_end|>
+[Turn 82] SFT Doctor: To better understand your condition, could you please tell me what brings you to the doctor today? Is there any specific symptom or reason you are consulting?<|agent_end|><|im_end|>
+[Turn 82] Patient: I am experiencing pain in my upper abdomen. The pain is burning and persistent, and it radiates to my throat. I also have a bitter taste in my mouth. The pain has been present for about a week. I have not had black stools
+[Turn 83] SFT Doctor: Based on your description, the pain in your upper abdomen that radiates to your throat and is associated with a bitter taste in your mouth could be related to a gastrointestinal issue, such as GERD or possibly a peptic ulcer. I will need more information to narrow down the differential diagnoses.
+
+Do you have any other symptoms such as nausea, vomiting, or difficulty swallowing?<|im_end|>
+[Turn 83] Patient: No.<|im_end|>
+[Turn 84] SFT Doctor: It seems there was a mix-up. Could you please tell me what brings you in today?<|im_end|>
+[Turn 84] Patient: I have pain in my upper abdomen. It feels burning and is worse after eating. The pain radiates to my chest. It started suddenly a day ago. I am overweight. I have a burning sensation that starts in my stomach and goes up into
+[Turn 85] SFT Doctor: I see you have a burning pain in your upper abdomen that worsens after eating and radiates to your chest. You mentioned it started suddenly a day ago and that you are overweight. Can you tell me if you have any other symptoms, such as nausea, vomiting, or difficulty swallowing?<|agent_end|><|im_end|>
+[Turn 85] Patient: No.<|im_end|>
+[Turn 86] SFT Doctor: It seems there was a mix-up. Could you please tell me what brings you to the doctor today?<|agent_end|><|im_end|>
+[Turn 86] Patient: I have pain in my upper abdomen. The pain is burning and radiates to my throat. It started suddenly yesterday. I am not significantly overweight. I do not drink alcohol excessively. I do not have a hiatal hernia. I have not
+[Turn 87] SFT Doctor: I see you have a burning pain in your upper abdomen that radiates to your throat. Can you tell me if you are experiencing any nausea or vomiting along with this pain?<|agent_end|><|im_end|>
+[Turn 87] Patient: No.<|im_end|>
+[Turn 88] SFT Doctor: It seems there was a mix-up. Could you please tell me why you are consulting today?<|im_end|>
+[Turn 88] Patient: I am consulting today because I am experiencing pain.<|im_end|>
+[Turn 89] SFT Doctor: I see you are experiencing pain. Could you describe the pain for me? Is it sharp, dull, throbbing, or something else?<|agent_end|><|im_end|>
+[Turn 89] Patient: Dull.<|im_end|>
+[Turn 90] SFT Doctor: It seems like you're describing a type of pain. Could you tell me more about the pain you're experiencing? Is it sharp, dull, or something else? Also, what is the chief complaint that brings you in today?<|agent_end|><|im_end|>
+[Turn 90] Patient: Yes.  
+The pain is burning.  
+The chief complaint is a burning sensation in the stomach that goes up into the throat, accompanied by a bitter taste.<|im_end|>
+[Turn 91] SFT Doctor: Based on your description, you are experiencing a burning sensation in the stomach that goes up into the throat, accompanied by a bitter taste. This could be indicative of a condition such as GERD (Gastroesophageal Reflux Disease). To better understand your symptoms and rule out other possibilities, can you tell me if you have any other symptoms, such as nausea, vomiting, or difficulty swallowing?<|agent_end|><|im_end|>
+[Turn 91] Patient: No.<|im_end|>
+[Turn 92] SFT Doctor: It seems there was a mix-up. Could you please tell me what brings you in today?<|im_end|>
+[Turn 92] Patient: I have upper abdominal pain that radiates to my back. The pain is a constant burning sensation. It started gradually over the past week. I am overweight. I have a burning sensation that starts in my stomach and goes up into my throat, with
+[Turn 93] SFT Doctor: Based on your description, you are experiencing upper abdominal pain that radiates to your back, a constant burning sensation, and a burning sensation that goes up into your throat. This could be related to several conditions, including gastritis, GERD, or possibly an ulcer. I will now ask you some specific questions to help narrow down the possible causes. 
+
+Do you have any other symptoms such as nausea, vomiting, or difficulty swallowing?<|agent_end|><|im_end|>
+[Turn 93] Patient: No.<|im_end|>
+[Turn 94] SFT Doctor: It seems there was a mix-up. Could you please tell me what brings you in to see the doctor today?<|im_end|>
+[Turn 94] Patient: I have pain in my upper abdomen. It's a burning sensation that starts in my stomach and goes up into my throat, and I have a bitter taste in my mouth. The pain is constant and has been there for a few weeks. I don
+[Turn 95] SFT Doctor: Based on your description, the burning sensation in your upper abdomen that goes up into your throat and the bitter taste in your mouth suggest a possible gastrointestinal issue, such as GERD (Gastroesophageal Reflux Disease). Could you tell me if you also have any other symptoms like nausea, vomiting, or difficulty swallowing?<|agent_end|><|im_end|>
+[Turn 95] Patient: No.<|im_end|>
+[Turn 96] SFT Doctor: It seems there was a mix-up. Could you please tell me what brings you to the clinic today?<|im_end|>
+[Turn 96] Patient: I have upper abdominal pain that comes and goes. It feels like a burning sensation. It radiates to my chest. It started gradually over the past week. I am significantly overweight. I have a burning sensation that starts in my stomach and goes up
+[Turn 97] SFT Doctor: Thank you for the details. You mentioned a burning sensation in your upper abdomen that radiates to your chest. This could be related to a variety of conditions, including GERD or gastritis. Could you tell me if you have any other symptoms such as nausea, vomiting, or difficulty swallowing?<|agent_end|><|im_end|>
+[Turn 97] Patient: No.<|im_end|>
+[Turn 98] SFT Doctor: It seems there was a mix-up. Could you please tell me what brings you in today?<|im_end|>
+[Turn 98] Patient: I have upper abdominal pain that comes and goes. It feels burning and is worse after eating. I also have a bitter taste in my mouth. The pain radiates to my throat. It started about a week ago. I am not significantly overweight.
+[Turn 99] SFT Doctor: Based on your symptoms, it seems you may be experiencing symptoms of GERD (Gastroesophageal Reflux Disease). The burning pain in your upper abdomen, especially after eating, and the bitter taste in your mouth are classic signs. The pain radiating to your throat further supports this. We will need to explore more details to confirm this and rule out other conditions.<|im_end|>
+[Turn 99] Patient: Yes  
+Yes  
+Burning sensation starting in the stomach and moving up into the throat  
+Yes  
+Black stools  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No<|im_end|>
+[Turn 100] SFT Doctor: Based on your symptoms, I believe you are experiencing symptoms of a gastrointestinal issue. The burning sensation in your stomach and the black stools are concerning. I recommend you seek immediate medical attention to rule out serious conditions such as gastrointestinal bleeding. Please go to the emergency room or contact your healthcare provider right away.<|im_end|>
+[Turn 100] Patient: Yes  
+Black stools  
+Burning sensation starting in the stomach and going up into the throat  
+Bitter taste in the mouth  
+Yes  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No  
+No
+
+--- RESULTS FOR PATIENT 0 ---
+Base Model Correct: True (Predicted: Gastroesophageal Reflux Disease (GERD)<|im_end|>)
+SFT Model Correct:  False (Predicted: None)
+Evaluation complete. Saved to sft_evaluation_results.json
+Base Model Win Rate: 100.0%
+SFT Model Win Rate: 0.0%

@@ -1,0 +1,62 @@
+[
+    {
+        "patient_id": 0,
+        "target_disease": "GERD",
+        "total_turns": 10,
+        "model_diagnosis": "GERD",
+        "is_correct": true,
+        "turns": [
+            {
+                "turn_number": 1,
+                "patient_query": "I have a cough.",
+                "doctor_response": "When did your cough start?"
+            },
+            {
+                "turn_number": 2,
+                "patient_query": "I've had the cough for about 2 days.",
+                "doctor_response": "Is the cough accompanied by any other symptoms, such as fever, difficulty breathing, or chest pain?"
+            },
+            {
+                "turn_number": 3,
+                "patient_query": "Yes, I have pain somewhere related to my reason for consulting.",
+                "doctor_response": "Where exactly is the pain located - is it in your chest, back, or somewhere else?"
+            },
+            {
+                "turn_number": 4,
+                "patient_query": "The pain is in my lower chest and upper chest.",
+                "doctor_response": "That's helpful to know. Are you experiencing any shortness of breath or difficulty speaking in sentences due to the cough?"
+            },
+            {
+                "turn_number": 5,
+                "patient_query": "No.",
+                "doctor_response": "Have you recently been exposed to anyone with a similar illness or traveled anywhere recently that might have exposed you to a contagious disease?"
+            },
+            {
+                "turn_number": 6,
+                "patient_query": "No.",
+                "doctor_response": "Have you had any recent respiratory infections, such as a cold or flu, or have you been smoking or exposed to secondhand smoke?"
+            },
+            {
+                "turn_number": 7,
+                "patient_query": "No.",
+                "doctor_response": "Have you experienced any recent changes in your environment, such as exposure to dust, pollution, or allergens, that might have triggered your symptoms?"
+            },
+            {
+                "turn_number": 8,
+                "patient_query": "No.",
+                "doctor_response": "Have you had any recent respiratory issues or chronic conditions, such as asthma or chronic obstructive pulmonary disease (COPD), that might be contributing to your symptoms?"
+            },
+            {
+                "turn_number": 9,
+                "patient_query": "No.",
+                "doctor_response": "Have you had a recent history of heartburn or acid reflux, which might be causing your chest pain and cough?"
+            },
+            {
+                "turn_number": 10,
+                "patient_query": "Yes, I have a hiatal hernia.",
+                "doctor_response": "Considering your hiatal hernia and the location of the pain in your lower and upper chest, I'm going to take a closer look at the possibility of gastroesophageal reflux disease (GERD) causing your symptoms. \n\nDIAGNOSIS: GERD"
+            }
+        ],
+        "judge_response": "YES"
+    }
+]

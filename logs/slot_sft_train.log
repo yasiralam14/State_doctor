@@ -1,0 +1,7 @@
+nohup: ignoring input
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+Traceback (most recent call last):
+  File "/home/salam4/state_llms/state_doctor/sloth_sft_trainer.py", line 4, in <module>
+    from trl import SFTTrainer, SFTConfig, DataCollatorForCompletionOnlyLM
+ImportError: cannot import name 'DataCollatorForCompletionOnlyLM' from 'trl' (/home/salam4/miniconda3/envs/ht_hvae/lib/python3.10/site-packages/trl/__init__.py)
