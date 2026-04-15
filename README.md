@@ -1,10 +1,10 @@
 # 🏥 State-Tracking Doctor LLM
 
-> A fine-tuned medical diagnostic AI powered by **Meta-Llama-3.1-8B** that conducts structured, multi-turn patient interviews and maintains a dynamic internal state to reach accurate diagnoses — trained end-to-end with SFT + GRPO reinforcement learning.
+> A fine-tuned medical diagnostic AI powered by **Meta-Llama-3.1-8B** that conducts structured, multi-turn patient interviews and maintains a dynamic internal state to reach accurate diagnoses — trained end-to-end with SFT + GDPO reinforcement learning.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Base%20Model-Llama%203.1%208B-blue?logo=meta" />
-  <img src="https://img.shields.io/badge/Training-SFT%20%2B%20GRPO-green" />
+  <img src="https://img.shields.io/badge/Training-SFT%20%2B%20GDPO-green" />
   <img src="https://img.shields.io/badge/Dataset-DDXPlus-orange" />
   <img src="https://img.shields.io/badge/Framework-HuggingFace%20%7C%20TRL%20%7C%20PEFT-yellow" />
   <img src="https://img.shields.io/badge/License-MIT-lightgrey" />
@@ -43,7 +43,7 @@ Phase 2: Supervised Fine-Tuning (SFT)
     ↓ Custom special tokens: <|state_start|>, <|state_end|>, <|agent_start|>, <|agent_end|>
     ↓ ~5,350 training examples | 3 epochs
 
-Phase 3: GRPO Reinforcement Learning
+Phase 3: GDPO Reinforcement Learning
     ↓ Multi-objective reward shaping (6 reward functions)
     ↓ Learns to ask questions adaptively based on info level
     ↓ Final model: meta3.18b-state-tracker-grpo-final
@@ -77,7 +77,7 @@ When `action_type` switches to `"diagnosis"`, the model commits to its top diffe
 
 ---
 
-## 🎯 GRPO Reward Functions
+## 🎯 GDPO Reward Functions
 
 The model is trained with **6 composite reward signals** via Group Relative Policy Optimization:
 
@@ -113,12 +113,12 @@ state_doctor/
 │   ├── train_sft_doctor.py           # Phase 2: SFT with QLoRA (r=256)
 │   ├── train_sft.py                  # Alternative SFT trainer
 │   ├── sloth_sft_trainer.py          # Unsloth-accelerated SFT variant
-│   ├── train_gdpo.py                 # Phase 3: GRPO with 6 reward functions
+│   ├── train_gdpo.py                 # Phase 3: GDPO with 6 reward functions
 │   └── merge_model.py                # Merge LoRA adapter → full model
 │
 ├── 📏 Evaluation
 │   ├── evaluate_sft_doctor.py        # Full evaluation pipeline (base vs SFT)
-│   ├── create_gdpo_dataset.py        # Build GRPO training dataset
+│   ├── create_gdpo_dataset.py        # Build GDPO training dataset
 │   ├── create_sft_pairs.py           # Build (x, y) SFT pairs
 │   └── investigate_prompt.py         # Debug and inspect model outputs
 │
@@ -132,7 +132,7 @@ state_doctor/
 ├── 📜 Generated Datasets
 │   ├── multi_turn_dataset.jsonl      # Raw generated conversations
 │   ├── formatted_processed_data.json # SFT-formatted (x, y) pairs
-│   └── rl_dataset.json               # GRPO training dataset
+│   └── rl_dataset.json               # GDPO training dataset
 │
 ├── 🧪 Evaluation Logs
 │   ├── base_evaluation_logs.json     # Base model (Llama-3.1-8B) results
@@ -208,7 +208,7 @@ Key hyperparameters:
 python merge_model.py
 ```
 
-### 5. Train with GRPO
+### 5. Train with GDPO
 
 ```bash
 python train_gdpo.py
@@ -291,8 +291,8 @@ Standard conversational models tend to forget earlier symptoms and loop with rep
 ### Why QLoRA r=256?
 We use a high rank to maximize expressive capacity — the model needs to learn fundamentally new output formats (structured JSON + special token delimiters) while retaining general medical knowledge from pre-training. Standard `r=8` or `r=16` adapters were found to be insufficient.
 
-### Why GRPO over PPO?
-GRPO (Group Relative Policy Optimization) is simpler to implement, requires no separate critic/reward model, and works well with multiple reward signals. It excels at structured output tasks where the reward is rule-based and deterministic.
+### Why GDPO over PPO?
+GDPO (Group Relative Policy Optimization) is simpler to implement, requires no separate critic/reward model, and works well with multiple reward signals. It excels at structured output tasks where the reward is rule-based and deterministic.
 
 ---
 
